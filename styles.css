@@ -1,0 +1,143 @@
+body {
+  font-family: "Merriweather", serif;
+  background-color: #cbc4af;
+  color: #222222;
+  line-height: 1.5em;
+  max-width: 50em;
+  margin: 0 auto;
+  padding: 1em;
+  text-align: left;
+}
+
+h1 {
+  text-align: center;
+  color: #4a2c2a;
+  border-bottom: 2px solid #4a2c2a;
+  padding-bottom: 0.5em;
+  margin-bottom: 1em;
+}
+
+h2 {
+  text-align: left;
+  color: #4a2c2a;
+  border-bottom: 1px solid #4a2c2a;
+  padding-bottom: 0.5em;
+  margin-bottom: 1em;
+}
+
+nav.top-nav,
+nav.bottom-nav {
+  display: flex;
+  justify-content: center;
+  gap: 1rem;
+
+  margin: 1em 0;
+  background-color: #ABABAB;
+  padding: 0.5em;
+  border-radius: 8px;
+}
+.content-section {
+  text-align: justify;
+}
+nav a {
+  text-decoration: none;
+  color: #592214;
+  font-weight: bold;
+}
+
+nav a:hover {
+  text-decoration: underline;
+}
+
+.float-image {
+  float: left;
+  margin: 0 1em 1em 0;
+  max-width: 40%;
+  height: auto;
+}
+.intro {
+  text-align: center;
+  padding: 2em;
+}
+
+.intro img {
+  max-width: 100%;
+  height: auto;
+}
+
+.flex-section {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 2em;
+  margin-top: 2em;
+  text-align: left;
+}
+
+.flex-text {
+  flex: 1 1 60%;
+  text-align: justify;
+}
+
+.flex-image {
+  flex: 1 1 35%;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+}
+
+.flex-image img {
+  width: 250px;
+  height: auto;
+  max-height: 380px;
+  border-radius: 8px;
+  object-fit: contain;
+}
+footer {
+  text-align: center;
+  margin-top: 2em;
+  font-size: 0.9em;
+  color: #555;
+  border-top: 1px solid #cccccc;
+  padding-top: 1em;
+  clear: both;
+}
+.flex-section {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 2em;
+  margin-top: 2em;
+  text-align: left;
+}
+
+.flex-text {
+  flex: 1 1 60%;
+  text-align: justify;
+}
+
+.flex-image {
+  flex: 1 1 35%;
+}
+
+.flex-image img {
+  width: 250px;
+  max-height: 400px;
+  object-fit: contain;
+}
+
+.center-text {
+  text-align: right;
+}
+
+.chapter1-text {
+  text-align: justify;
+}
+.chapter2-text {
+  text-align: justify;
+}
+.chapter3-text {
+  text-align: justify;
+}
